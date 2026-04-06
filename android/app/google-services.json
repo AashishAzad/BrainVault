@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "737191655884",
+    "project_id": "brainvault-1437b",
+    "storage_bucket": "brainvault-1437b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737191655884:android:e2f06b280136bcdd2ac569",
+        "android_client_info": {
+          "package_name": "com.example.brainvault"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "737191655884-fckeo755id9aokl1d70p4mnvldl4eqqm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.brainvault",
+            "certificate_hash": "17bf49971a2a96a6773e90bea663b6d08cd685bd"
+          }
+        },
+        {
+          "client_id": "737191655884-hshaflr3g1rjvgalthqr8inkc8n41ulo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDykd1aeaLnp5YIb_lzJAIZNstUItREKFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "737191655884-hshaflr3g1rjvgalthqr8inkc8n41ulo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
